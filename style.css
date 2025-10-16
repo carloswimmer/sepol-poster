@@ -7,38 +7,35 @@ body {
 }
 
 .page {
+    position: relative; 
     width: 90cm;
     height: 120cm;
     border: 1px solid gray;
-    padding: 3cm;
-    display: grid;
-    grid-template-rows: min-content repeat(7, auto);
-    grid-template-columns: 1fr 1fr;
-    row-gap: 2cm;
-    column-gap: 2cm;
-    grid-template-areas: 
-    'title title'
-    'author author'
-    'introduction goal'
-    'context context'
-    'practice results'
-    'discussion conclusion'
-    'references references'
-    'key-words key-words';
+    padding: 4cm;
+    display: flex;
+    flex-direction: column;
+    gap: 2cm;
+}
+
+.title-container {
+    display: flex;
+}
+
+.title-container > img {
+    height: 92%;
 }
 
 .title {
-    grid-area: title;
     text-align: center;
     font-weight: bold;
     font-size: 70pt;
     text-transform: uppercase;
+    flex: 1;
 }
 
 .author {
-    grid-area: author;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
     align-items: center;
     font-size: 40pt;
     font-weight: bold;
@@ -49,40 +46,17 @@ body {
     margin: -0.5cm 0;
 }
 
-.introduction {
-    grid-area: introduction;
+.extra-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2cm;
+
 }
 
-.goal {
-    grid-area: goal;
-}
-
-.context {
-    grid-area: context;
-}
-
-.practice {
-    grid-area: practice;
-}
-
-.results {
-    grid-area: results;
-}
-
-.discussion {
-    grid-area: discussion;
-}
-
-.conclusion {
-    grid-area: conclusion;
-}
-
-.references {
-    grid-area: references;
-}
-
-.key-words {
-    grid-area: key-words;
+.extra-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 2cm;
 }
 
 .card {
@@ -90,7 +64,6 @@ body {
     position: relative;
     border: 0.3cm solid;
     overflow: hidden;
-    height: fit-content;
 }
 
 .card-title {
@@ -98,22 +71,32 @@ body {
     top: 0;
     left: 0;
     right: 0;
-    height: 4cm;
+    height: 3cm;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 40pt;
+    font-size: 44pt;
     font-weight: bold;
     text-transform: uppercase;
 }
 
 .card-title h2 {
-    font-size: 30pt;
+    font-size: 32pt;
 }
 
 .card-content {
-    padding: 6cm 2cm 2cm;
-    font-size: 28pt;
+    padding: 4.5cm 2cm 2cm;
+    font-size: 32pt;
+}
+
+.img-text {
+    display: flex;
+    gap: 1.5cm
+}
+
+.img-text > img {
+    height: 7cm;
+    width: fit-content;
 }
 
 .card-content ul {
@@ -154,6 +137,87 @@ body {
 
 .card-orange .card-title {
     background-color: #ffd9c2;
+}
+
+.photo-subtitle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5cm;
+    margin-bottom: 1cm;
+    text-align: center;
+}
+
+.photo-subtitle > img {
+    height: 12cm;
+    width: fit-content;
+    border-radius: 3cm;
+}
+
+.photo-subtitle.top {
+    padding-bottom: 1cm;
+    align-items: start;
+    text-align: left;
+}
+
+.photo-subtitle.bottom {
+    padding-top: 1cm;
+    align-items: end;
+    text-align: right;
+}
+
+.footer {
+    position: absolute;
+    bottom: 4cm;
+    left: 4cm;
+    right: 4cm;
+    display: flex;
+    align-items: flex-end;
+}
+
+.references {
+    border-radius: 0;
+}
+
+.introduction {
+}
+
+.goal {
+}
+
+.context {
+}
+
+.practice {
+}
+
+.results {
+}
+
+.discussion {
+}
+
+.conclusion {
+}
+
+.references .card-content {
+    background-color: #d9f4cd;
+}
+
+.key-words-border {
+    border-top: 2cm solid white;
+    border-right: 2cm solid white;
+    border-left: none;
+    border-bottom: none;
+}
+
+.key-words .card-content {
+    background-color: #fff3c2;
+    border-radius: 0;
+}
+
+.key-words > .card-title {
+    border-radius: 2cm 2cm 0 0;
 }
 
 @media print {
