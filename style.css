@@ -10,7 +10,6 @@ body {
 	position: relative;
 	width: 90cm;
 	height: 120cm;
-	border: 1px solid gray;
 	padding: 4cm;
 	display: flex;
 	flex-direction: column;
@@ -28,7 +27,7 @@ body {
 .title {
 	text-align: center;
 	font-weight: bold;
-	font-size: 70pt;
+	font-size: 66pt;
 	text-transform: uppercase;
 	flex: 1;
 }
@@ -84,8 +83,8 @@ body {
 }
 
 .card-content {
-	padding: 4.5cm 2cm 2cm;
-	font-size: 32pt;
+	padding: 4cm 2cm 1.5cm;
+	font-size: 30pt;
 }
 
 .img-text {
@@ -94,7 +93,7 @@ body {
 }
 
 .img-text > img {
-	height: 7cm;
+	height: 6.5cm;
 	width: fit-content;
 }
 
@@ -149,7 +148,7 @@ body {
 }
 
 .photo-subtitle > img {
-	height: 12cm;
+	height: 11cm;
 	width: fit-content;
 	border-radius: 3cm;
 }
@@ -226,7 +225,7 @@ body {
 	display: flex;
 	align-items: center;
 	justify-content: space-evenly;
-	padding-top: 0.75cm;
+	padding-top: 0.5cm;
 }
 
 .qr-code-text {
@@ -241,7 +240,7 @@ body {
 }
 
 .qr-code-text p {
-	font-weight: 800;
+	font-weight: 700;
 	font-size: 26pt;
 }
 
