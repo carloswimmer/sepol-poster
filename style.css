@@ -1,182 +1,182 @@
 body {
-    display: flex;
-    justify-content: center;
-    padding-top: 5cm;
-    font-family: Open Sans;
-    color: #444;
+	display: flex;
+	justify-content: center;
+	padding-top: 5cm;
+	font-family: "Open Sans", sans-serif;
+	color: #444;
 }
 
 .page {
-    position: relative; 
-    width: 90cm;
-    height: 120cm;
-    border: 1px solid gray;
-    padding: 4cm;
-    display: flex;
-    flex-direction: column;
-    gap: 2cm;
+	position: relative;
+	width: 90cm;
+	height: 120cm;
+	border: 1px solid gray;
+	padding: 4cm;
+	display: flex;
+	flex-direction: column;
+	gap: 2cm;
 }
 
 .title-container {
-    display: flex;
+	display: flex;
 }
 
 .title-container > img {
-    height: 92%;
+	height: 92%;
 }
 
 .title {
-    text-align: center;
-    font-weight: bold;
-    font-size: 70pt;
-    text-transform: uppercase;
-    flex: 1;
+	text-align: center;
+	font-weight: bold;
+	font-size: 70pt;
+	text-transform: uppercase;
+	flex: 1;
 }
 
 .author {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    font-size: 40pt;
-    font-weight: bold;
-    text-transform: uppercase;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	font-size: 40pt;
+	font-weight: bold;
+	text-transform: uppercase;
 }
 
 .author p {
-    margin: -0.5cm 0;
+	margin: -0.5cm 0;
 }
 
 .extra-columns {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2cm;
-
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 2cm;
 }
 
 .extra-rows {
-    display: flex;
-    flex-direction: column;
-    gap: 2cm;
+	display: flex;
+	flex-direction: column;
+	gap: 2cm;
 }
 
 .card {
-    border-radius: 2cm;
-    position: relative;
-    border: 0.3cm solid;
-    overflow: hidden;
+	border-radius: 2cm;
+	position: relative;
+	border: 0.3cm solid;
+	overflow: hidden;
 }
 
 .card-title {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3cm;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 44pt;
-    font-weight: bold;
-    text-transform: uppercase;
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 3cm;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 44pt;
+	font-weight: bold;
+	text-transform: uppercase;
 }
 
 .card-title h2 {
-    font-size: 32pt;
+	font-size: 32pt;
 }
 
 .card-content {
-    padding: 4.5cm 2cm 2cm;
-    font-size: 32pt;
+	padding: 4.5cm 2cm 2cm;
+	font-size: 32pt;
 }
 
 .img-text {
-    display: flex;
-    gap: 1.5cm
+	display: flex;
+	gap: 1.5cm;
 }
 
 .img-text > img {
-    height: 7cm;
-    width: fit-content;
+	height: 7cm;
+	width: fit-content;
 }
 
 .card-content ul {
-    margin: 0;
+	margin: 0;
 }
 
 /* Card Amarelo */
 .card-yellow {
-    border-color: #fff3c2;
+	border-color: #fff3c2;
 }
 
 .card-yellow .card-title {
-    background-color: #fff3c2;
+	background-color: #fff3c2;
 }
 
 /* Card Azul */
 .card-blue {
-    border-color: #afe2e4;
+	border-color: #afe2e4;
 }
 
 .card-blue .card-title {
-    background-color: #afe2e4;
+	background-color: #afe2e4;
 }
 
 /* Card Verde */
 .card-green {
-    border-color: #d9f4cd;
+	border-color: #d9f4cd;
 }
 
 .card-green .card-title {
-    background-color: #d9f4cd;
+	background-color: #d9f4cd;
 }
 
 /* Card Laranja */
 .card-orange {
-    border-color: #ffd9c2;
+	border-color: #ffd9c2;
 }
 
 .card-orange .card-title {
-    background-color: #ffd9c2;
+	background-color: #ffd9c2;
 }
 
 .photo-subtitle {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.5cm;
-    margin-bottom: 1cm;
-    text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.5cm;
+	margin-bottom: 1cm;
+	text-align: center;
+	font-style: italic;
 }
 
 .photo-subtitle > img {
-    height: 12cm;
-    width: fit-content;
-    border-radius: 3cm;
+	height: 12cm;
+	width: fit-content;
+	border-radius: 3cm;
 }
 
 .photo-subtitle.top {
-    padding-bottom: 1cm;
-    align-items: start;
-    text-align: left;
+	padding-bottom: 1cm;
+	align-items: start;
+	text-align: left;
 }
 
 .photo-subtitle.bottom {
-    padding-top: 1cm;
-    align-items: end;
-    text-align: right;
+	padding-top: 1cm;
+	align-items: end;
+	text-align: right;
 }
 
 .footer {
-    position: absolute;
-    bottom: 4cm;
-    left: 4cm;
-    right: 4cm;
-    display: flex;
-    align-items: flex-end;
+	position: absolute;
+	bottom: 4cm;
+	left: 4cm;
+	right: 4cm;
+	display: flex;
+	align-items: flex-end;
 }
 
-.references {
-    border-radius: 0;
+.references li {
+	margin-bottom: 6pt;
 }
 
 .introduction {
@@ -201,33 +201,44 @@ body {
 }
 
 .references .card-content {
-    background-color: #d9f4cd;
+	background-color: #d9f4cd;
 }
 
-.key-words-border {
-    border-top: 2cm solid white;
-    border-right: 2cm solid white;
-    border-left: none;
-    border-bottom: none;
+.practices-special-wrapper {
+	padding: 0 2cm 2cm 0;
+	background-color: white;
+	border-radius: 0 0 2cm 0;
 }
 
-.key-words .card-content {
-    background-color: #fff3c2;
-    border-radius: 0;
+.key-words {
+	gap: 0;
+	border: none;
+	border-radius: 0;
 }
 
-.key-words > .card-title {
-    border-radius: 2cm 2cm 0 0;
+.email-special-wrapper {
+	padding: 2cm 2cm 0 0;
+	background-color: white;
+	border-radius: 0 2cm 0 0;
+}
+
+.email .card-content {
+	background-color: #fff3c2;
+	border-radius: 0;
+}
+
+.email > .card-title {
+	border-radius: 2cm 2cm 0 0;
 }
 
 @media print {
-    body {
-        padding-top: 0;
-        margin: 0;
-    }
-    
-    @page {
-        size: 90cm 120cm;
-        margin: 0;
-    }
+	body {
+		padding-top: 0;
+		margin: 0;
+	}
+
+	@page {
+		size: 90cm 120cm;
+		margin: 0;
+	}
 }
