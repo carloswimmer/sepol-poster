@@ -222,13 +222,27 @@ body {
 	border-radius: 0 2cm 0 0;
 }
 
-.email .card-content {
-	background-color: #fff3c2;
-	border-radius: 0;
+.email .content {
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	padding-top: 0.75cm;
 }
 
-.email > .card-title {
-	border-radius: 2cm 2cm 0 0;
+.qr-code-text {
+	display: flex;
+	align-items: center;
+	gap: 1cm;
+}
+
+.qr-code-text img {
+	height: 3.5cm;
+	width: fit-content;
+}
+
+.qr-code-text p {
+	font-weight: 800;
+	font-size: 26pt;
 }
 
 @media print {
